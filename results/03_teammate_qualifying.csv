@@ -1,0 +1,12 @@
+team,driver,teammate,sessions_won,sessions_lost,median_gap_pct
+Aston Martin,Fernando Alonso,Lance Stroll,19,2,0.356
+Williams,Carlos Sainz Jr.,Alexander Albon,18,4,0.286
+Haas,Oliver Bearman,Esteban Ocon,13,4,0.258
+Alpine,Pierre Gasly,Franco Colapinto,18,5,0.253
+Mercedes,Kimi Antonelli,George Russell,13,10,0.202
+Audi,Nico Hülkenberg,Gabriel Bortoleto,13,10,0.177
+Red Bull,Max Verstappen,Isack Hadjar,13,5,0.148
+Cadillac,Sergio Pérez,Valtteri Bottas,12,11,0.092
+McLaren,Lando Norris,Oscar Piastri,15,8,0.085
+Racing Bulls,Liam Lawson,Arvid Lindblad,11,9,0.049
+Ferrari,Charles Leclerc,Lewis Hamilton,14,9,0.047
