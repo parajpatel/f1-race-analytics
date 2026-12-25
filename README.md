@@ -8,7 +8,7 @@ It covers every race from 2014, when the turbo-hybrid engines came in, through t
 
 ### Pole is worth a lot
 
-The pole sitter won 55% of these races. Add second place on the grid and the front row won 78%. Third on the grid only won 10%, which is a bigger drop than I would have guessed.
+The pole sitter won 55% of these races. Add second place on the grid and the front row won 78%. Third on the grid only won 10%.
 
 ![Win rate by grid position](charts/01_grid_vs_result.png)
 
@@ -32,7 +32,7 @@ You can't just count places gained, because someone starting 19th has nowhere to
 
 ### New rules haven't made F1 any less top heavy
 
-This is the econ major in me. Regulators use the Herfindahl-Hirschman Index (HHI) to measure how concentrated a market is, so I ran it on each team's share of the points. It sat between roughly 1,900 and 2,300 every single season. 2025 was the most even year. When the rules changed in 2022 and 2026, points got more concentrated than the year before.
+Regulators use the Herfindahl-Hirschman Index (HHI) to measure how concentrated a market is, so I ran it on each team's share of the points. It sat between roughly 1,900 and 2,300 every single season. 2025 was the most even year. When the rules changed in 2022 and 2026, points got more concentrated than the year before.
 
 ![Constructor points concentration](charts/05_competitive_balance.png)
 
